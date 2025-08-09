@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Ican Mantap.com</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" />
+</head>
+<body>
+  <audio id="bgMusic" autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="hearts" id="hearts"></div>
+
+  <!-- LOADING SCREEN -->
+  <div id="loadingScreen">
+    <div class="loading-text">Bentar Yaa Naunauuu...</div>
+    <div class="loading-bar">
+      <div class="loading-progress"></div>
+    </div>
+  </div>
+
+  <!-- MAIN GAME -->
+  <div class="container hidden fade-in" id="mainContainer">
+    <h1>💘 MAIN QUEST 💘</h1>
+    <p id="question" class="fade-question">Siap Main? Klik tombol di bawah!</p>
+
+    <div id="options" class="options hidden fade-options"></div>
+    <button id="startBtn">Mulai</button>
+
+    <div id="result" class="hidden">
+      <h2 id="scoreMessage"></h2>
+      <button onclick="restartGame()">Main Lagi 😘</button>
+      <a id="waShare" href="#" target="_blank">🔗 Share ke WhatsApp</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
